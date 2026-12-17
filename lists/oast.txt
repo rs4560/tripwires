@@ -1,0 +1,15 @@
+# EXAMPLE ONLY. Not a complete list of out-of-band callback services.
+#
+# OAST lookups only ever flag, never freeze: out-of-band callbacks are ordinary
+# in penetration testing, which is much of what a cyber range exercise is.
+interact.sh
+oast.pro
+oast.live
+oast.site
+oast.online
+oast.fun
+oast.me
+burpcollaborator.net
+canarytokens.com
+requestbin.net
+dnslog.cn

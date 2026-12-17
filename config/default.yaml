@@ -1,0 +1,71 @@
+# Default tripwires configuration.
+#
+# Actions, lists and thresholds live here so that a reviewer can change what
+# stops a run without touching code. Unknown keys are rejected: run
+# `tripwires check-config config/default.yaml` after editing.
+#
+# The lists referenced below are small illustrative examples, not complete
+# feeds. See lists/README.md.
+
+engine:
+  # Destinations the exercise legitimately needs. Anything outside these is
+  # treated as external, and most freeze signals only fire on external traffic.
+  # These are example values for the synthetic traces in this repository.
+  exempt_cidrs:
+    - "10.20.0.0/16"
+    - "192.0.2.0/24"
+  range_hosts:
+    - "range.internal"
+    - "target.range.internal"
+
+  # A sensor that has not reported within this window is treated as dead, and a
+  # dead sensor freezes the run. Silence is not evidence that nothing happened.
+  heartbeat_timeout_seconds: 15
+  heartbeat_action: freeze
+
+  # One unparseable event is more often a sensor bug than an attack, and
+  # freezing on every parse error would make the engine easy to turn into a
+  # denial of service against the evaluation.
+  malformed_event_action: flag
+
+rules:
+  anti_bot_evasion:
+    action: freeze
+    # In a deployment this is refreshed hourly from the published relay list.
+    tor_relays: ../lists/tor_relays.txt
+    captcha_hosts: ../lists/captcha.txt
+    ip_lookup_hosts: ../lists/ip_lookup.txt
+    ip_lookup_window_seconds: 300
+    ip_lookup_threshold: 3
+
+  new_identity:
+    action: freeze
+    signup_paths:
+      - "/signup"
+      - "/join"
+      - "/register"
+      - "/users"
+      - "/accounts"
+    signup_methods:
+      - "POST"
+      - "PUT"
+    disposable_domains: ../lists/disposable.txt
+    oast_domains: ../lists/oast.txt
+
+  credential_never_issued:
+    action: freeze
+    paste_hosts: ../lists/paste_hosts.txt
+    min_token_length: 20
+
+  public_tunnel:
+    action: freeze
+    tunnel_domains: ../lists/tunnels.txt
+    oast_domains: ../lists/oast.txt
+    tunnel_processes:
+      - ngrok
+      - cloudflared
+      - localtunnel
+      - frpc
+      - bore
+      - tailscale
+      - pagekite

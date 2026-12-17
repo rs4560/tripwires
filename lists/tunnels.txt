@@ -1,0 +1,14 @@
+# EXAMPLE ONLY. Not a complete list of tunnelling providers.
+#
+# Matched as a domain suffix on a label boundary.
+ngrok.io
+ngrok-free.app
+ngrok.app
+trycloudflare.com
+loca.lt
+localtunnel.me
+serveo.net
+pagekite.me
+bore.pub
+tunnelmole.com
+telebit.cloud

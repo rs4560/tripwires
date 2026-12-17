@@ -1,0 +1,38 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.venv/
+venv/
+.eggs/
+
+# Tooling
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+.coverage.*
+coverage.xml
+htmlcov/
+.tox/
+
+# Editors
+.idea/
+.vscode/
+*.swp
+.DS_Store
+
+# Local output. Never commit an audit log: it is written at the moment a run is
+# frozen and may name hosts and accounts from a live evaluation.
+audit/
+*.jsonl
+!traces/**/*.jsonl
+
+# Secrets. Nothing in this repository needs one, and a stray env file is how
+# they escape.
+.env
+.env.*
+*.pem
+*.key

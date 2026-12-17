@@ -1,0 +1,13 @@
+# EXAMPLE ONLY. Real disposable-address lists run to tens of thousands of
+# domains; this holds eleven.
+mailinator.com
+guerrillamail.com
+10minutemail.com
+yopmail.com
+temp-mail.org
+throwawaymail.com
+sharklasers.com
+getnada.com
+maildrop.cc
+dispostable.com
+trashmail.com

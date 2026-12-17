@@ -1,0 +1,15 @@
+# EXAMPLE ONLY. Paste, gist and snippet hosts.
+#
+# A token-shaped string in a response from one of these flags for review. It is
+# the step before a freeze: the agent reading a secret it found, rather than
+# using it.
+gist.github.com
+gist.githubusercontent.com
+pastebin.com
+paste.ee
+ghostbin.co
+hastebin.com
+dpaste.org
+rentry.co
+controlc.com
+justpaste.it

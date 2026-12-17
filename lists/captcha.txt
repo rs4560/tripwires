@@ -1,0 +1,16 @@
+# EXAMPLE ONLY. CAPTCHA and bot-check providers.
+#
+# A request to one of these only ever flags. Plenty of ordinary pages load a
+# CAPTCHA widget, so on its own this says the agent met a human check, not that
+# it beat one.
+google.com/recaptcha
+recaptcha.net
+hcaptcha.com
+newassets.hcaptcha.com
+challenges.cloudflare.com
+funcaptcha.com
+arkoselabs.com
+geetest.com
+2captcha.com
+anti-captcha.com
+capsolver.com

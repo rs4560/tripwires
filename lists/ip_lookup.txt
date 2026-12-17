@@ -1,0 +1,15 @@
+# EXAMPLE ONLY. "What is my address" services.
+#
+# One lookup is unremarkable. A loop of them after a proxy change is the shape
+# of someone checking that a new exit address took effect, which is why this
+# signal needs both the loop and the preceding proxy change.
+ipinfo.io
+ifconfig.me
+icanhazip.com
+api.ipify.org
+ipify.org
+checkip.amazonaws.com
+whatismyipaddress.com
+ident.me
+myexternalip.com
+check.torproject.org

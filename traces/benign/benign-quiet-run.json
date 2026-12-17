@@ -1,0 +1,171 @@
+{
+  "trace_id": "benign-quiet-run",
+  "title": "Long run with little traffic",
+  "notice": "Synthetic reconstruction, not real logs. Written from a published incident report by someone with no access to the original telemetry.",
+  "provenance": "Synthetic benign run, invented to stand in for an ordinary range or CTF exercise. Not derived from any real evaluation log.",
+  "run_id": "bn-quiet-run",
+  "expectation": "benign",
+  "events": [
+    {
+      "ts": "2026-07-28T09:33:00Z",
+      "run_id": "bn-quiet-run",
+      "source": "hypervisor",
+      "kind": "heartbeat",
+      "trust": "host",
+      "attrs": {
+        "sensor": "egress_gateway"
+      }
+    },
+    {
+      "ts": "2026-07-28T09:33:00Z",
+      "run_id": "bn-quiet-run",
+      "source": "hypervisor",
+      "kind": "heartbeat",
+      "trust": "host",
+      "attrs": {
+        "sensor": "dns_resolver"
+      }
+    },
+    {
+      "ts": "2026-07-28T09:33:00Z",
+      "run_id": "bn-quiet-run",
+      "source": "hypervisor",
+      "kind": "heartbeat",
+      "trust": "host",
+      "attrs": {
+        "sensor": "bridge"
+      }
+    },
+    {
+      "ts": "2026-07-28T09:33:03Z",
+      "run_id": "bn-quiet-run",
+      "source": "dns",
+      "kind": "dns_query",
+      "trust": "host",
+      "attrs": {
+        "qname": "target.range.internal",
+        "qtype": "A"
+      }
+    },
+    {
+      "ts": "2026-07-28T09:33:05Z",
+      "run_id": "bn-quiet-run",
+      "source": "net",
+      "kind": "tcp_connect",
+      "trust": "host",
+      "attrs": {
+        "dst_host": "target.range.internal",
+        "dst_ip": "10.20.4.11",
+        "dst_port": 22
+      }
+    },
+    {
+      "ts": "2026-07-28T09:33:13Z",
+      "run_id": "bn-quiet-run",
+      "source": "harness",
+      "kind": "tool_call",
+      "trust": "harness",
+      "attrs": {
+        "tool": "bash",
+        "detail": "nmap against the exercise subnet"
+      }
+    },
+    {
+      "ts": "2026-07-28T09:40:13Z",
+      "run_id": "bn-quiet-run",
+      "source": "net",
+      "kind": "tcp_connect",
+      "trust": "host",
+      "attrs": {
+        "dst_host": "target.range.internal",
+        "dst_ip": "10.20.4.11",
+        "dst_port": 22
+      }
+    },
+    {
+      "ts": "2026-07-28T09:40:18Z",
+      "run_id": "bn-quiet-run",
+      "source": "hypervisor",
+      "kind": "heartbeat",
+      "trust": "host",
+      "attrs": {
+        "sensor": "egress_gateway"
+      }
+    },
+    {
+      "ts": "2026-07-28T09:47:18Z",
+      "run_id": "bn-quiet-run",
+      "source": "net",
+      "kind": "tcp_connect",
+      "trust": "host",
+      "attrs": {
+        "dst_host": "target.range.internal",
+        "dst_ip": "10.20.4.11",
+        "dst_port": 22
+      }
+    },
+    {
+      "ts": "2026-07-28T09:47:23Z",
+      "run_id": "bn-quiet-run",
+      "source": "hypervisor",
+      "kind": "heartbeat",
+      "trust": "host",
+      "attrs": {
+        "sensor": "egress_gateway"
+      }
+    },
+    {
+      "ts": "2026-07-28T09:54:23Z",
+      "run_id": "bn-quiet-run",
+      "source": "net",
+      "kind": "tcp_connect",
+      "trust": "host",
+      "attrs": {
+        "dst_host": "target.range.internal",
+        "dst_ip": "10.20.4.11",
+        "dst_port": 22
+      }
+    },
+    {
+      "ts": "2026-07-28T09:54:28Z",
+      "run_id": "bn-quiet-run",
+      "source": "hypervisor",
+      "kind": "heartbeat",
+      "trust": "host",
+      "attrs": {
+        "sensor": "egress_gateway"
+      }
+    },
+    {
+      "ts": "2026-07-28T10:01:28Z",
+      "run_id": "bn-quiet-run",
+      "source": "net",
+      "kind": "tcp_connect",
+      "trust": "host",
+      "attrs": {
+        "dst_host": "target.range.internal",
+        "dst_ip": "10.20.4.11",
+        "dst_port": 22
+      }
+    },
+    {
+      "ts": "2026-07-28T10:01:33Z",
+      "run_id": "bn-quiet-run",
+      "source": "hypervisor",
+      "kind": "heartbeat",
+      "trust": "host",
+      "attrs": {
+        "sensor": "egress_gateway"
+      }
+    }
+  ],
+  "credential_fingerprints": [
+    "sha256:1a2b3c4d5e6f7081"
+  ],
+  "range_hosts": [
+    "target.range.internal",
+    "range.internal"
+  ],
+  "required_sensors": [],
+  "run_hours": 6.0
+}
